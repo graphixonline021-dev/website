@@ -1,0 +1,174 @@
+!
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - Modern Tailwind Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-green-600">future dev Feroz Mustafa</a>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition">Home</a>
+                    <a href="#features" class="text-gray-600 hover:text-blue-600 transition">Features</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#contact"
+                        class="bg-blue-600 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-700 transition">Get
+                        Started</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-600 hover:text-blue-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-2">
+            <a href="#"
+                class="block text-gray-600 hover:bg-blue-50 hover:text-blue-600 px-3 py-2 rounded-md transition">Home</a>
+            <a href="#features"
+                class="block text-gray-600 hover:bg-blue-50 hover:text-blue-600 px-3 py-2 rounded-md transition">Features</a>
+            <a href="#contact"
+                class="block text-gray-600 hover:bg-blue-50 hover:text-blue-600 px-3 py-2 rounded-md transition">Contact</a>
+            <a href="#contact"
+                class="block text-center bg-blue-600 text-white px-4 py-2 rounded-md font-medium hover:bg-blue-700 transition">Get
+                Started</a>
+        </div>
+    </nav>
+
+    <section class="bg-gradient-to-r from-blue-50-to-indigo-50 py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight">
+                    Make Your Business <br><span class="text-blue-600">Smarter & Faster</span>
+                </h1>
+                <p class="text-lg text-gray-600">
+                    Tailwind CSS ka use karke behtareen aur responsive websites banayein, wo bhi bina kisi extra CSS
+                    file ke. Yeh bohot fast aur modern hai.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#features"
+                        class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 shadow-lg transition">Explore
+                        More</a>
+                    <a href="#"
+                        class="bg-blue text-blue-700 border border--300 px-6 py-3 rounded-lg font-medium hover:bg-gray-50 transition">Live
+                        Demo</a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500&q=80"
+                    alt="Hero Image" class="rounded-2xl shadow-2xl w-full max-w-md object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Hamari Khususiyaat (Features)</h2>
+            <p class="mt-4 text-gray-600">Hum aapko aisi services dete hain jo aapke business ko next level par le
+                jayein.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+                <div
+                    class="bg-blue-100 text-blue-600 w-12 h-12 rounded-lg flex items-center justify-center font-bold text-xl mb-6">
+                    ⚡</div>
+                <h3 class="text-xl font-bold mb-3">Super Fast Speed</h3>
+                <p class="text-gray-600">Tailwind CSS website ko behad fast load karne mein madad karta hai kyunki iska
+                    file size chota hota hai.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+                <div
+                    class="bg-green-100 text-green-600 w-12 h-12 rounded-lg flex items-center justify-center font-bold text-xl mb-6">
+                    📱</div>
+                <h3 class="text-xl font-bold mb-3">Fully Responsive</h3>
+                <p class="text-gray-600">Aapki website Mobile, Tablet, aur Desktop sabhi screens par bilkul perfect
+                    dikhegi.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+                <div
+                    class="bg-purple-100 text-purple-600 w-12 h-12 rounded-lg flex items-center justify-center font-bold text-xl mb-6">
+                    🎨</div>
+                <h3 class="text-xl font-bold mb-3">Modern Design</h3>
+                <p class="text-gray-600">Khoobsurat utility classes ki madad se aap jaisa chahein waisa custom design
+                    bana sakte hain.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-gray-100 py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto bg-white p-8 sm:p-12 rounded-2xl shadow-xl">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold text-gray-900">Humse Rabta Karein</h2>
+                <p class="text-gray-600 mt-2">Koi sawaal hai? Form bharein, hum jald hi aapse baat karenge.</p>
+            </div>
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Aapka Naam</label>
+                        <input type="text"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
+                            placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                        <input type="email"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
+                            placeholder="john@example.com">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                    <textarea rows="4"
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
+                        placeholder="Apna message yahan likhein..."></textarea>
+                </div>
+                <button type="submit"
+                    class="w-full bg-blue-600 text-white font-medium py-3 rounded-lg hover:bg-blue-700 transition shadow-md">Message
+                    Bheinjein</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <div class="text-white font-bold text-xl">TechNova</div>
+            <div class="text-sm">
+                &copy; 2026 TechNova. All rights reserved.
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Twitter</a>
+                <a href="#" class="hover:text-white transition">GitHub</a>
+                <a href="#" class="hover:text-white transition">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
